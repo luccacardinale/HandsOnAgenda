@@ -1,0 +1,14 @@
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\bin\Debug\net8.0\AulaDateTime.exe
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\bin\Debug\net8.0\AulaDateTime.deps.json
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\bin\Debug\net8.0\AulaDateTime.runtimeconfig.json
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\bin\Debug\net8.0\AulaDateTime.dll
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\bin\Debug\net8.0\AulaDateTime.pdb
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\AulaDateTime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\AulaDateTime.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\AulaDateTime.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\AulaDateTime.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\AulaDateTime.dll
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\refint\AulaDateTime.dll
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\AulaDateTime.pdb
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\AulaDateTime.genruntimeconfig.cache
+C:\Users\labsfiap\source\repos\AulaDateTime\AulaDateTime\obj\Debug\net8.0\ref\AulaDateTime.dll
